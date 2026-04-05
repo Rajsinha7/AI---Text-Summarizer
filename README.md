@@ -1,9 +1,4 @@
-# Ai-text-Summerizer
 
-
-Perfect! Based on the code you shared, I can generate a **detailed tech stack summary** for your project’s README. Here’s a polished version:
-
----
 
 # 📝 AI Text Summarizer
 
